@@ -3,8 +3,8 @@
 > **Python-based Analytics Project | Data Exploration | Predictive Modeling | Business Insights**
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)     
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange)     
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-yellow)
        
 ---                             
